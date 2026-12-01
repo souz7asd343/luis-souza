@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /dist/
+Disallow: /src/
+Disallow: /node_modules/
+Allow: /
